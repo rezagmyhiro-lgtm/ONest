@@ -1,29 +1,73 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#09090d"><meta name="description" content="ONEst؛ تجربه‌ای سینمایی برای کشف داستان‌هایی که فراموش نمی‌شوند.">
-<title>ONEst — دنیای سینما</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONEst — طراحی لوگو و هویت بصری</title>
+  <meta name="description" content="پورتفولیوی فریلنسری ONEst در حوزه طراحی لوگو، هویت بصری برند و ارائه سینمایی." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/main.css" />
 </head>
 <body>
-<div class="intro" id="intro" aria-label="ONEst"><div class="intro-art"><img src="assets/onest-emblem.svg" alt=""><span class="intro-orbit"></span></div><div class="intro-word">ONE<span>st</span></div><p>هر داستان، یک جهان تازه</p><div class="intro-line"><i></i></div></div>
-<header class="topbar"><a class="brand" href="#home" aria-label="ONEst"><img src="assets/onest-emblem.svg" alt=""><span>ONE<span>st</span></span></a><nav><a href="#home">خانه</a><a href="#discover">کشف فیلم</a><a href="#collections">مجموعه‌ها</a><a href="#about">درباره ما</a></nav><div class="nav-actions"><button class="search-open" id="searchOpen" aria-label="جستجو">⌕</button><a class="contact-pill" href="mailto:eyt5213@gmail.com">ارتباط با ما <b>↗</b></a><button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button></div></header>
-<main id="home">
-<section class="hero"><div class="hero-bg"></div><div class="hero-grain"></div><div class="hero-content"><div class="eyebrow"><i></i> پرده‌ی تازه‌ای از سینما</div><h1>داستان‌ها را<br><em>زندگی کن.</em></h1><p>به ONEst خوش آمدی؛ جایی برای کشف جهان‌های تازه، قهرمان‌های فراموش‌نشدنی و لحظه‌هایی که تا مدت‌ها با تو می‌مانند.</p><div class="hero-buttons"><a class="btn-primary" href="#discover">ورود به دنیای فیلم‌ها <span>←</span></a><a class="btn-ghost" href="#about"><span class="play-icon">▶</span> درباره ONEst</a></div><div class="hero-note"><span class="note-line"></span><span>یک قاب؛ بی‌نهایت احتمال</span></div></div><div class="hero-poster"><div class="poster-frame"><img src="assets/onest-emblem.svg" alt="نشان سینمایی ONEst"><div class="poster-caption">THE ART OF STORYTELLING</div><div class="poster-index">01 / ONE</div></div><div class="floating-chip">✦ <span>قصه‌ی بعدی منتظر توست</span></div></div><div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-mark">↓</span><span>01 — 04</span></div></section>
-<section class="ticker" aria-label="شعار"><div>ONE STORY <b>✳</b> ONE WORLD <b>✳</b> ONEst <b>✳</b> YOUR NEXT OBSESSION <b>✳</b> ONE STORY <b>✳</b> ONE WORLD <b>✳</b> ONEst <b>✳</b></div></section>
-<section class="section discover" id="discover"><div class="section-heading"><div><div class="eyebrow"><i></i> انتخاب با توست</div><h2>از کجا <em>شروع کنیم؟</em></h2></div><p>ژانر مورد علاقه‌ات را انتخاب کن و ماجراجویی بعدی‌ات را پیدا کن.</p></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="drama">درام</button><button class="filter" data-filter="scifi">علمی‌تخیلی</button><button class="filter" data-filter="mystery">معمایی</button><button class="filter" data-filter="adventure">ماجراجویی</button></div><label class="search-box"><span>⌕</span><input id="movieSearch" type="search" placeholder="جستجوی عنوان..." aria-label="جستجوی فیلم"></label></div><div class="movie-grid" id="movieGrid">
-<article class="movie-card featured" data-genre="scifi" data-title="میان ستاره‌ای"><div class="movie-art art-one"><span class="art-kicker">A JOURNEY BEYOND</span><span class="art-number">01</span><div class="planet"></div><div class="art-title">میان<br>ستاره‌ای</div></div><div class="movie-info"><div><h3>میان ستاره‌ای</h3><p>علمی‌تخیلی · درام</p></div><span class="rating">★ 9.0</span></div></article>
-<article class="movie-card" data-genre="mystery" data-title="سایه‌های پنهان"><div class="movie-art art-two"><span class="art-kicker">NOTHING IS AS IT SEEMS</span><span class="art-number">02</span><div class="moon"></div><div class="art-title">سایه‌های<br>پنهان</div></div><div class="movie-info"><div><h3>سایه‌های پنهان</h3><p>معمایی · هیجان‌انگیز</p></div><span class="rating">★ 8.7</span></div></article>
-<article class="movie-card" data-genre="adventure" data-title="آخرین افق"><div class="movie-art art-three"><span class="art-kicker">FIND YOUR HORIZON</span><span class="art-number">03</span><div class="sun"></div><div class="art-title">آخرین<br>افق</div></div><div class="movie-info"><div><h3>آخرین افق</h3><p>ماجراجویی · فانتزی</p></div><span class="rating">★ 8.9</span></div></article>
-<article class="movie-card" data-genre="drama" data-title="فصل خاموش"><div class="movie-art art-four"><span class="art-kicker">A QUIET KIND OF MAGIC</span><span class="art-number">04</span><div class="window"></div><div class="art-title">فصل<br>خاموش</div></div><div class="movie-info"><div><h3>فصل خاموش</h3><p>درام · اجتماعی</p></div><span class="rating">★ 8.5</span></div></article>
-</div><p class="empty-state" id="emptyState" hidden>چیزی پیدا نشد؛ جستجوی دیگری امتحان کن.</p><p class="catalog-note">عنوان‌ها و امتیازهای این بخش نمونه‌های نمایشی برای معرفی قالب هستند.</p></section>
-<section class="manifesto" id="about"><div class="manifesto-art"><img src="assets/onest-emblem.svg" alt="نشان ONEst"><span>ONE / STORY / INFINITE WORLDS</span></div><div class="manifesto-copy"><div class="eyebrow"><i></i> فراتر از یک صفحه</div><h2>سینما فقط<br><em>تماشا کردن نیست.</em></h2><p>ONEst با عشق به قصه‌ها ساخته شده؛ یک خانه‌ی دیجیتال برای کشف فیلم، ساختن فهرست تماشا و پیدا کردن داستان بعدی. طراحی ما از تاریکی سالن سینما، نور پروژکتور و جادوی پرده‌ی بزرگ الهام گرفته است.</p><a href="mailto:eyt5213@gmail.com" class="text-link">ایده‌ای داری؟ با ما حرف بزن <b>↗</b></a></div></section>
-<section class="collections section" id="collections"><div class="section-heading"><div><div class="eyebrow"><i></i> حال و هوای امشب</div><h2>جهان‌هایی برای <em>غرق شدن</em></h2></div><p>هر حال‌وهوا، یک مسیر تازه برای تماشا.</p></div><div class="collection-grid"><a href="#discover" class="collection c-one"><span>01 / DREAM</span><strong>رویاهای<br>دوردست</strong><b>کشف مجموعه ←</b></a><a href="#discover" class="collection c-two"><span>02 / MYSTERY</span><strong>رازهای<br>ناگفته</strong><b>کشف مجموعه ←</b></a><a href="#discover" class="collection c-three"><span>03 / FEEL</span><strong>قصه‌های<br>ماندگار</strong><b>کشف مجموعه ←</b></a></div></section>
-<section class="contact-band"><div><div class="eyebrow"><i></i> با ما در ارتباط باش</div><h2>پرده‌ی بعدی را <em>با هم بسازیم.</em></h2></div><a class="btn-primary" href="mailto:eyt5213@gmail.com">eyt5213@gmail.com <span>↗</span></a></section>
-</main><footer><a class="brand" href="#home"><img src="assets/onest-emblem.svg" alt=""><span>ONE<span>st</span></span></a><p>© <span id="year"></span> ONEst — ساخته‌شده برای عاشقان داستان.</p><a href="mailto:eyt5213@gmail.com">ارتباط با ما ↗</a></footer>
-<div class="search-overlay" id="searchOverlay" aria-hidden="true"><button id="searchClose" aria-label="بستن">×</button><label><span>⌕</span><input id="overlaySearch" placeholder="دنبال چه داستانی هستی؟" type="search"></label><p>عنوان فیلم را جستجو کن</p></div>
-<script src="app.js"></script>
-</body></html>
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="false">
+    <canvas id="intro-canvas" width="960" height="540"></canvas>
+    <div class="intro-ui">
+      <div class="intro-brand"><span class="ivory">ONE</span><span class="crimson">st</span></div>
+      <button id="skip-intro" class="btn-ghost" type="button" data-i18n="skipIntro">رد شدن از مقدمه</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand-mark" aria-label="ONEst">
+        <span class="ivory">ONE</span><span class="crimson">st</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#/" data-i18n="navHome">خانه</a>
+        <a href="#/#selected-work" data-i18n="navWork">نمونه‌کارها</a>
+        <a href="#/#services" data-i18n="navServices">خدمات</a>
+        <a href="#/cinema" data-i18n="navCinema">پروژه سینمایی</a>
+        <a href="#/about" data-i18n="navAbout">درباره ONEst</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang-toggle" class="btn-chip" type="button">EN</button>
+        <button id="watchlist-btn" class="btn-chip" type="button">
+          <span data-i18n="watchlist">فهرست من</span>
+          <span id="watchlist-count" class="count-pill">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="site-main"></main>
+
+  <aside id="watchlist-drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3 data-i18n="watchlist">فهرست من</h3>
+        <button id="close-drawer" class="btn-ghost" type="button">✕</button>
+      </div>
+      <div id="watchlist-items" class="drawer-body"></div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-mark"><span class="ivory">ONE</span><span class="crimson">st</span></div>
+        <p class="muted small" data-i18n="footerNote">طراحی لوگو و هویت بصری · طرح‌های مفهومی با برچسب واضح</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:eyt5213@gmail.com">eyt5213@gmail.com</a>
+        <a href="https://github.com/rezagmyhiro-lgtm/ONest" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://rezagmyhiro-lgtm.github.io/ONest/" target="_blank" rel="noreferrer">GitHub Pages</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
